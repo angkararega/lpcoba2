@@ -1,0 +1,9 @@
+<IfModule mod_rewrite.c>
+Options +FollowSymLinks
+Options All -Indexes
+
+ReWriteEngine On
+RewriteRule ^(.*?)/(.*?)/(.*?)$  index.php?id=$1-$2-$3 [L,NC]
+RewriteRule ^(.*?)/(.*?)$  index.php?id=$1-$2 [L,NC]
+RewriteRule ^(.*?)$  index.php?id=$1 [QSA,L]
+</IfModule>
